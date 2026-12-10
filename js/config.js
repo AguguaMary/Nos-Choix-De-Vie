@@ -13,7 +13,7 @@ const CONFIG = {
   // Adresses complètes de vos profils, ex. : "https://www.instagram.com/votre_nom"
   reseaux: {
     Instagram: "https://www.instagram.com/lordlymary",
-    TikTok: "",
+    TikTok: "https://www.tiktok.com/@lordlymary?_r=1&_t=ZS-9C6waYuNi7g",
     LinkedIn: "https://www.linkedin.com/in/lordlymary"
   }
 };
