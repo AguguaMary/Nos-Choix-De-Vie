@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Commander mon exemplaire | Nos choix de vie</title>
+<meta name="description" content="Précommandez Nos choix de vie, Tome 1 : Le sacrifice à 4 000 FCFA, marque-page offert. Commande par WhatsApp, à Abidjan.">
+<meta name="author" content="AGUGUA O. Mary">
+<meta name="theme-color" content="#081332">
+<!-- Après publication, remplacez VOTRE-NOM (voir README) -->
+<link rel="canonical" href="https://VOTRE-NOM.github.io/nos-choix-de-vie/commander.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Nos choix de vie">
+<meta property="og:title" content="Commander mon exemplaire | Nos choix de vie">
+<meta property="og:description" content="Précommandez Nos choix de vie, Tome 1 : Le sacrifice à 4 000 FCFA, marque-page offert. Commande par WhatsApp, à Abidjan.">
+<meta property="og:url" content="https://VOTRE-NOM.github.io/nos-choix-de-vie/commander.html">
+<meta property="og:image" content="https://VOTRE-NOM.github.io/nos-choix-de-vie/assets/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Couverture du roman Nos choix de vie, Tome 1 : Le sacrifice">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/icone-180.png">
+<link rel="preload" href="assets/fonts/noto-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur">
+    <a class="marque" href="index.html">Nos choix de vie</a>
+    <button class="bascule" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav id="navigation" aria-label="Navigation principale"><ul class="menu"><li><a href="index.html">Accueil</a></li><li><a href="livre.html">Le livre</a></li><li><a href="extrait.html">Lire un extrait</a></li><li><a href="auteure.html">L’auteure</a></li><li><a href="commander.html" aria-current="page">Commander</a></li></ul></nav>
+    
+  </div>
+</header>
+<main id="contenu">
+
+<section class="titre-page"><div class="conteneur"><h1>Commander mon exemplaire</h1><p>Remplissez le formulaire, puis envoyez le message préparé sur WhatsApp. Les commandes sont pour le moment réservées aux personnes situées à Abidjan.</p></div></section>
+<section class="section"><div class="conteneur commande">
+<div>
+<noscript><p class="alerte">JavaScript doit être activé pour préparer votre commande.</p></noscript>
+<form id="formulaire" novalidate>
+  <div class="champ"><label for="nom">Nom et prénoms</label><input id="nom" name="nom" autocomplete="name" maxlength="80" aria-describedby="erreur-nom"><p class="erreur" id="erreur-nom" hidden></p></div>
+  <div class="champ"><label for="telephone">Numéro WhatsApp</label><input id="telephone" name="telephone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" aria-describedby="aide-tel erreur-telephone"><p class="aide" id="aide-tel">10 chiffres, avec ou sans +225.</p><p class="erreur" id="erreur-telephone" hidden></p></div>
+  <div class="champ"><label for="quantite">Quantité souhaitée</label><div class="quantite"><button type="button" id="moins" aria-label="Retirer un exemplaire">−</button><input id="quantite" name="quantite" type="number" inputmode="numeric" min="1" max="50" value="1" aria-describedby="erreur-quantite"><button type="button" id="plus" aria-label="Ajouter un exemplaire">+</button></div><p class="erreur" id="erreur-quantite" hidden></p></div>
+  <div class="champ"><label for="commune">Commune de résidence à Abidjan</label><select id="commune" name="commune" aria-describedby="erreur-commune"><option value="">Choisir une commune</option><option>Abobo</option><option>Adjamé</option><option>Attécoubé</option><option>Cocody</option><option>Koumassi</option><option>Marcory</option><option>Plateau</option><option>Port-Bouët</option><option>Treichville</option><option>Yopougon</option><optgroup label="Grand Abidjan"><option>Anyama</option><option>Bingerville</option><option>Songon</option></optgroup></select><p class="erreur" id="erreur-commune" hidden></p></div>
+  <div class="champ"><label for="quartier">Quartier</label><input id="quartier" name="quartier" autocomplete="address-level3" maxlength="80" aria-describedby="erreur-quartier"><p class="erreur" id="erreur-quartier" hidden></p></div>
+  <fieldset><legend>Mode de réception</legend><div class="choix"><label><input type="radio" name="reception" value="Livraison"> Livraison</label><label><input type="radio" name="reception" value="Retrait"> Retrait</label></div><p class="aide">Les modalités vous seront communiquées après votre commande.</p><p class="erreur" id="erreur-reception" hidden></p></fieldset>
+  <div class="total-ligne"><span>Montant total</span><output id="total" for="quantite">4 000 FCFA</output></div>
+  <button class="bouton bouton-nuit" type="submit" disabled>Préparer ma commande</button>
+</form>
+<div class="confirmation" id="confirmation" tabindex="-1" hidden style="margin-top:2rem">
+  <h2>Votre commande est prête à être envoyée</h2>
+  <p><strong>Elle n’est pas encore transmise.</strong> Ouvrez WhatsApp, puis appuyez sur « Envoyer ». La commande sera prise en compte une fois votre message reçu.</p>
+  <p class="alerte" id="sans-numero" hidden>Numéro WhatsApp de l’auteure à configurer : l’envoi n’est pas encore possible.</p>
+  <div class="actions"><a class="bouton bouton-or" id="envoyer" hidden>Envoyer sur WhatsApp</a><button class="bouton bouton-ligne" type="button" id="copier">Copier le message</button></div>
+  <p class="aide" id="retour-copie" role="status"></p>
+  <pre id="apercu"></pre>
+</div>
+</div>
+<aside class="marque-page" aria-label="Votre précommande">
+  <img src="assets/img/couverture-480.webp" width="480" height="720" alt="">
+  <p class="prix"><span data-prix>4 000 FCFA</span></p>
+  <p>l’exemplaire, en précommande</p>
+  <p>Un marque-page est offert avec chaque exemplaire.</p>
+</aside>
+</div></section>
+</main>
+<footer class="pied">
+  <div class="conteneur">
+    <div class="pied-grille">
+      <div><p class="marque">Nos choix de vie</p><p>Tome 1 : Le sacrifice<br>Un roman d’AGUGUA O. Mary</p></div>
+      <div><h2>Le site</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="livre.html">Le livre</a></li><li><a href="extrait.html">Lire un extrait</a></li><li><a href="auteure.html">L’auteure</a></li><li><a href="commander.html">Commander</a></li></ul></div>
+      <div><h2>Suivre l’auteure</h2><ul class="reseaux" data-reseaux><li>Réseaux à venir</li></ul></div>
+    </div>
+    <p class="mentions">© 2026 Mary O. AGUGUA. Tous droits réservés. Commandes à Abidjan uniquement.</p>
+  </div>
+</footer>
+
+<script src="js/config.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/commande.js" defer></script>
+</body>
+</html>
